@@ -2,6 +2,54 @@
   "categoria": "Novidades",
   "produtos": [
     {
+      "codigo": "6734",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO PRETO",
+      "imagem": "6734.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV",
+      "subcategoria_id": "18"
+    },
+    {
+      "codigo": "6733",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO CINZA",
+      "imagem": "6733.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV",
+      "subcategoria_id": "18"
+    },
+    {
+      "codigo": "6732",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO PRETO",
+      "imagem": "6732.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
+    },
+    {
+      "codigo": "6731",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO DOURADO",
+      "imagem": "6731.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
+    },
+    {
       "codigo": "6730",
       "descricao": "RELOGIO ROLEX DOURADO FUNDO CINZA COM CALENDÁRIO",
       "imagem": "6730.jpg",
@@ -240,6 +288,18 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "12/11/2026",
       "tags": "#NV"
+    },
+    {
+      "codigo": "6684",
+      "descricao": "COLAR CORAÇÃO MADREPÉROLA 46+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6684.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "02/11/2026",
+      "tags": "#NV#DT"
     },
     {
       "codigo": "6683",

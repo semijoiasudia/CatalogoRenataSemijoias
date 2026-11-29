@@ -2,6 +2,30 @@
   "categoria": "Destaques",
   "produtos": [
     {
+      "codigo": "6732",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO PRETO",
+      "imagem": "6732.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
+    },
+    {
+      "codigo": "6731",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO DOURADO",
+      "imagem": "6731.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
+    },
+    {
       "codigo": "6730",
       "descricao": "RELOGIO ROLEX DOURADO FUNDO CINZA COM CALENDÁRIO",
       "imagem": "6730.jpg",
@@ -121,6 +145,18 @@
       "dataUltimaEntrada": "26/11/2026",
       "tags": "#NV#DT#BK",
       "subcategoria_id": "3"
+    },
+    {
+      "codigo": "6684",
+      "descricao": "COLAR CORAÇÃO MADREPÉROLA 46+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6684.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "02/11/2026",
+      "tags": "#NV#DT"
     },
     {
       "codigo": "6683",

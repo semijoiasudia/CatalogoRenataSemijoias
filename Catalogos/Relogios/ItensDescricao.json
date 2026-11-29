@@ -2,6 +2,54 @@
   "categoria": "RELOGIO",
   "produtos": [
     {
+      "codigo": "6734",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO PRETO",
+      "imagem": "6734.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "27/11/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6733",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO CINZA",
+      "imagem": "6733.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "27/11/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6732",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO PRETO",
+      "imagem": "6732.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6731",
+      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO DOURADO",
+      "imagem": "6731.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6730",
       "descricao": "RELOGIO ROLEX DOURADO FUNDO CINZA COM CALENDÁRIO",
       "imagem": "6730.jpg",
