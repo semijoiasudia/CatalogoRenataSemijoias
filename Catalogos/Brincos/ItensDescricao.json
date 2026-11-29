@@ -1053,18 +1053,6 @@
       "subcategoria_id": "6"
     },
     {
-      "codigo": "6173",
-      "descricao": "BRINCO DUAS GOTAS CURVAS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6173.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "79,90",
-      "precoConsignado": "89,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/05/2026",
-      "subcategoria_id": "7"
-    },
-    {
       "codigo": "6165",
       "descricao": "BRINCO DUO ARGOLA CLICK CRAVEJADA COLORS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1625,18 +1613,6 @@
       "pastaFotos": "Catalogos/Brincos/",
       "precoOferta": "74,90",
       "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "22/11/2025",
-      "subcategoria_id": "7"
-    },
-    {
-      "codigo": "5619",
-      "descricao": "BRINCO FLOR ORGÂNICA TAM M",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5619.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "84,90",
-      "precoConsignado": "119,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "22/11/2025",
       "subcategoria_id": "7"
@@ -2828,19 +2804,6 @@
       "banho": "Prata",
       "dataUltimaEntrada": "04/10/2024",
       "subcategoria_id": "9"
-    },
-    {
-      "codigo": "3206",
-      "descricao": "BRINCO TRIANGULO ORGANICO P",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "3206.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "29,90",
-      "precoConsignado": "59,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "13/06/2024",
-      "subcategoria_id": "7",
-      "tags": "#BN"
     }
   ]
 }
