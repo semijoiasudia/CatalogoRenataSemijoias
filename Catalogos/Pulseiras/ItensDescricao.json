@@ -134,18 +134,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6482",
-      "descricao": "PULSEIRA MEDALHA ESPÍRITO SANTO VAZADA",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6482.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "102,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "13/08/2026",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6440",
       "descricao": "PULSEIRA ELOS 3X1 E PINGENTES DE FLOR",
       "tipo": "Semijoia banhada a Prata",
@@ -168,6 +156,30 @@
       "banho": "Prata",
       "dataUltimaEntrada": "09/08/2026",
       "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6336",
+      "descricao": "PULSEIRA MÃO (HAND CHAIN)",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6336.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "79,90",
+      "precoConsignado": "89,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "28/06/2026",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6330",
+      "descricao": "PULSEIRA LOSANGOS TRABALHADOS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6330.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "79,90",
+      "precoConsignado": "89,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "28/06/2026",
+      "tags": "#DT"
     },
     {
       "codigo": "6328",
@@ -194,18 +206,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6325",
-      "descricao": "PULSEIRA CORAÇÕES ENTRELAÇADOS E VENEZIANA",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6325.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "59,90",
-      "precoConsignado": "69,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "28/06/2026",
-      "tags": "#NV"
-    },
-    {
       "codigo": "6006",
       "descricao": "PULSEIRA ELOS 3X1",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -218,16 +218,27 @@
       "tags": "#NV"
     },
     {
-      "codigo": "5348",
-      "descricao": "PULSEIRA 7 TIFFANYS COLORS 17+3CM",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "5348.jpg",
+      "codigo": "4743",
+      "descricao": "PULSEIRA INFANTIL ARCO-ÍRIS 15CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "4743.jpg",
       "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "54,90",
+      "precoOferta": "39,90",
       "precoConsignado": "69,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "04/11/2025",
-      "tags": "#NV"
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/08/2025",
+      "tags": "#NV#IF"
+    },
+    {
+      "codigo": "4728",
+      "descricao": "PULSEIRA TIFFANYS COLORIDAS 5MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "4728.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "56,90",
+      "precoConsignado": "94,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/08/2025"
     },
     {
       "codigo": "4496",
