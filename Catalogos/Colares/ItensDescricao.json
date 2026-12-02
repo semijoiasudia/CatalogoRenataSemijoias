@@ -2,6 +2,18 @@
   "categoria": "COLAR",
   "produtos": [
     {
+      "codigo": "6735",
+      "descricao": "COLAR FIO DE NYLON CORAÇÃO MADREPÉROLA GLOW 12MM 39+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6735.jpg",
+      "pastaFotos": "Catalogos/Colares/",
+      "precoOferta": "102,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "02/12/2026",
+      "tags": "#NV"
+    },
+    {
       "codigo": "6702",
       "descricao": "COLAR PINGENTE CORAÇÃO ESPÍRITO SANTO 41+5CM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -134,18 +146,6 @@
       "tags": "#NY"
     },
     {
-      "codigo": "1501",
-      "descricao": "COLAR FIO DE NYLON CORAÇÃO CRAVEJADO 41+5CM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "1501.jpg",
-      "pastaFotos": "Catalogos/Colares/",
-      "precoOferta": "66,90",
-      "precoConsignado": "89,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "09/10/2026",
-      "tags": "#NY"
-    },
-    {
       "codigo": "1488",
       "descricao": "COLAR FIO DE NYLON 3 CORACOES 2 BANHOS 38+5CM",
       "tipo": "Semijoia banhada a 2 Banhos",
@@ -240,18 +240,6 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "13/08/2026",
       "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6447",
-      "descricao": "COLAR DUPLO BOLINHAS E CORAÇÃO SOLTO 35/40 + 12CM",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6447.jpg",
-      "pastaFotos": "Catalogos/Colares/",
-      "precoOferta": "109,90",
-      "precoConsignado": "119,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "09/08/2026",
-      "tags": "#NV"
     },
     {
       "codigo": "6445",
@@ -403,6 +391,17 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "4526",
+      "descricao": "COLAR ESFERA 47+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "4526.jpg",
+      "pastaFotos": "Catalogos/Colares/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/04/2026"
+    },
+    {
       "codigo": "5985",
       "descricao": "COLAR INFANTIL 3 PEDRAS COLORIDAS 35CM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -455,6 +454,17 @@
       "pastaFotos": "Catalogos/Colares/",
       "precoOferta": "109,90",
       "precoConsignado": "159,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/11/2025"
+    },
+    {
+      "codigo": "5332",
+      "descricao": "COLAR DUPLO ELOS CARTIER 2X3MM 47/59+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "5332.jpg",
+      "pastaFotos": "Catalogos/Colares/",
+      "precoOferta": "84,90",
+      "precoConsignado": "129,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "03/11/2025"
     },
