@@ -196,7 +196,7 @@
       "precoConsignado": "169,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "20/11/2026",
-      "tags": "#NV#DT#EX#FA",
+      "tags": "#NV#DT#FA",
       "subcategoria_id": "22"
     },
     {
@@ -573,6 +573,45 @@
       "subcategoria_id": "8"
     },
     {
+      "codigo": "6630",
+      "descricao": "BRINCO TRIÂNGULO ORGÂNICO VAZADO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6630.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "18/10/2026",
+      "tags": "#NV#DT#FA",
+      "subcategoria_id": "7"
+    },
+    {
+      "codigo": "6629",
+      "descricao": "BRINCO FOLHA ORGÂNICA TEXTURIZADA TAM M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6629.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "69,90",
+      "precoConsignado": "89,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "18/10/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "7"
+    },
+    {
+      "codigo": "6627",
+      "descricao": "BRINCO OVAL VAZADO ORGÂNICO TAM M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6627.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "79,90",
+      "precoConsignado": "102,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "18/10/2026",
+      "tags": "#NV#DT#FA",
+      "subcategoria_id": "7"
+    },
+    {
       "codigo": "6623",
       "descricao": "BRINCO ARGOLA CLICK COLORS E VERSO ESTRELAS VAZADAS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -794,6 +833,19 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6519",
+      "descricao": "BRINCO PONTO DE LUZ, ESPIRAL E 2 FIOS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6519.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "31/08/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "10"
+    },
+    {
       "codigo": "6518",
       "descricao": "BRINCO CORAÇÃO COM 3 FIOS E PINGENTES DE CORAÇÃO",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -803,7 +855,7 @@
       "precoConsignado": "104,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "31/08/2026",
-      "tags": "#NV#DT#EX",
+      "tags": "#NV#DT",
       "subcategoria_id": "10"
     },
     {
