@@ -2,6 +2,54 @@
   "categoria": "PULSEIRA",
   "produtos": [
     {
+      "codigo": "6677",
+      "descricao": "PULSEIRA MARGARIDAS EM PÉROLAS BRANCAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6677.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "69,90",
+      "precoConsignado": "102,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6669",
+      "descricao": "PULSEIRA DUPLA COM ELOS CARTIER E DIAMANTADOS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6669.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6668",
+      "descricao": "PULSEIRA PINGENTES DE MOEDAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6668.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6667",
+      "descricao": "PULSEIRA 3 PINGENTES - GRATIDÃO CRUZ E CORAÇÃO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6667.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6666",
       "descricao": "PULSEIRA RIVIERA CRISTA E PLAQUINHA GRATIDÃO",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -11,6 +59,54 @@
       "precoConsignado": "129,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6665",
+      "descricao": "PULSEIRA CORAÇÕES COLORS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6665.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "89,90",
+      "precoConsignado": "119,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
+      "codigo": "6664",
+      "descricao": "PULSEIRA DUPLA RIVIERA CRISTAL E BOLINHAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6664.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6663",
+      "descricao": "PULSEIRA BOLINHAS 4MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6663.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "69,90",
+      "precoConsignado": "89,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6648",
+      "descricao": "PULSEIRA PINGENTE PAI NOSSO E 2 PONTOS DE LUZ",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6648.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "89,90",
+      "precoConsignado": "102,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "29/10/2026",
       "tags": "#NV#DT"
     },
     {
@@ -50,18 +146,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6514",
-      "descricao": "PULSEIRA TIFFANYS 4MM COLORIDAS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6514.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "26/08/2026",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6511",
       "descricao": "PULSEIRA 3 PINGENTES DE CORAÇÃO VERDE ESMERALDA",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -72,18 +156,6 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "26/08/2026",
       "tags": "#NV"
-    },
-    {
-      "codigo": "6509",
-      "descricao": "PULSEIRA 3 CORAÇÕES COLORIDOS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6509.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "26/08/2026",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "6508",
@@ -131,18 +203,6 @@
       "precoConsignado": "109,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "13/08/2026",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6440",
-      "descricao": "PULSEIRA ELOS 3X1 E PINGENTES DE FLOR",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6440.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "89,90",
-      "precoConsignado": "102,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "09/08/2026",
       "tags": "#NV#DT"
     },
     {
@@ -203,18 +263,6 @@
       "precoConsignado": "89,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "28/06/2026",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6006",
-      "descricao": "PULSEIRA ELOS 3X1",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6006.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "89,90",
-      "precoConsignado": "102,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "31/03/2026",
       "tags": "#NV"
     },
     {

@@ -2,6 +2,93 @@
   "categoria": "Exclusivos",
   "produtos": [
     {
+      "codigo": "6740",
+      "descricao": "BRINCO 2 EM 1 MOEDAS ORGANICAS 2 BANHOS",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "6740.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "139,90",
+      "precoConsignado": "159,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "03/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "6"
+    },
+    {
+      "codigo": "6739",
+      "descricao": "BRINCO 2 BOTÕES TRABALHADOS - LUXO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6739.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "129,90",
+      "precoConsignado": "169,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "6"
+    },
+    {
+      "codigo": "6736",
+      "descricao": "BRINCO ARGOLA COM MARGARIDA EM PÉROLAS E PONTO DE LUZ",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6736.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "69,90",
+      "precoConsignado": "79,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "1"
+    },
+    {
+      "codigo": "6718",
+      "descricao": "ANEL SOLITÁRIO ZIRCÔNIA 10MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6718.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "25/11/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6677",
+      "descricao": "PULSEIRA MARGARIDAS EM PÉROLAS BRANCAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6677.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "69,90",
+      "precoConsignado": "102,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6676",
+      "descricao": "CHOKER MARGARIDAS EM PÉROLAS BRANCAS 35+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6676.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "109,90",
+      "precoConsignado": "139,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6660",
+      "descricao": "ANEL CHUVEIRINHO CRISTAL ZIRCÔNIAS CRISTAL - TAMANHOS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6660.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "119,90",
+      "precoConsignado": "139,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
       "codigo": "6518",
       "descricao": "BRINCO CORAÇÃO COM 3 FIOS E PINGENTES DE CORAÇÃO",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -13,6 +100,18 @@
       "dataUltimaEntrada": "31/08/2026",
       "tags": "#NV#DT#EX",
       "subcategoria_id": "10"
+    },
+    {
+      "codigo": "5638",
+      "descricao": "CHOKER ARO 3MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "5638.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "149,90",
+      "precoConsignado": "189,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/12/2026",
+      "tags": "#NV#DT#EX#FA"
     },
     {
       "codigo": "3374",

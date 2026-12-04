@@ -2,6 +2,45 @@
   "categoria": "BRINCO",
   "produtos": [
     {
+      "codigo": "6740",
+      "descricao": "BRINCO 2 EM 1 MOEDAS ORGANICAS 2 BANHOS",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "6740.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "139,90",
+      "precoConsignado": "159,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "03/12/2026",
+      "subcategoria_id": "6",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6739",
+      "descricao": "BRINCO 2 BOTÕES TRABALHADOS - LUXO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6739.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "129,90",
+      "precoConsignado": "169,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/12/2026",
+      "subcategoria_id": "6",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6736",
+      "descricao": "BRINCO ARGOLA COM MARGARIDA EM PÉROLAS E PONTO DE LUZ",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6736.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "69,90",
+      "precoConsignado": "79,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "03/12/2026",
+      "subcategoria_id": "1",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
       "codigo": "6719",
       "descricao": "BRINCO ARGOLA CLICK CRAVEJADA COLORS 3 FILEIRAS 3 CORES",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -470,19 +509,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6476",
-      "descricao": "BRINCO ARGOLA CLICK CRAVEJADA COLORS ZIRCÔNIAS QUADRADAS",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6476.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "13/08/2026",
-      "subcategoria_id": "3",
-      "tags": "#NV"
-    },
-    {
       "codigo": "6474",
       "descricao": "BRINCO ESFERA LISA 7MM",
       "tipo": "Semijoia banhada a Prata",
@@ -558,19 +584,6 @@
       "banho": "Prata",
       "dataUltimaEntrada": "13/08/2026",
       "subcategoria_id": "7",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6465",
-      "descricao": "BRINCO ARGOLA CLICK LISA ABAULADA 15MM",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6465.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "13/08/2026",
-      "subcategoria_id": "2",
       "tags": "#NV"
     },
     {
@@ -665,32 +678,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6449",
-      "descricao": "BRINCO FLOR COM ZIRCÔNIA CRISTAL NO CENTRO",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6449.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "102,90",
-      "precoConsignado": "109,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "10/08/2026",
-      "subcategoria_id": "8",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6200",
-      "descricao": "BRINCO CORAÇÃO CRAVEJADO COLORS E CRISTAL",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6200.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "119,90",
-      "precoConsignado": "129,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "09/08/2026",
-      "subcategoria_id": "9",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6435",
       "descricao": "BRINCO ESFERA 4MM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -753,19 +740,6 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "30/07/2026",
       "subcategoria_id": "9",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6414",
-      "descricao": "BRINCO CORAÇÃO LISO MÉDIO",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6414.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "49,90",
-      "precoConsignado": "59,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "30/07/2026",
-      "subcategoria_id": "7",
       "tags": "#NV"
     },
     {
@@ -899,19 +873,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6378",
-      "descricao": "BRINCO PONTO DE LUZ 6MM - BASE ALTA",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6378.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "49,90",
-      "precoConsignado": "59,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/07/2026",
-      "subcategoria_id": "8",
-      "tags": "#NV"
-    },
-    {
       "codigo": "6376",
       "descricao": "BRINCO PONTO DE LUZ 7MM - BASE ALTA",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -922,19 +883,6 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "29/07/2026",
       "subcategoria_id": "8",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6372",
-      "descricao": "BRINCO TRIO PONTO DE LUZ QUADRADO CRISTAL",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6372.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/07/2026",
-      "subcategoria_id": "26",
       "tags": "#NV"
     },
     {
@@ -951,19 +899,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "5521",
-      "descricao": "BRINCO ARGOLA CLICK TRABALHADA TAM M",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5521.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "69,90",
-      "precoConsignado": "89,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/07/2026",
-      "subcategoria_id": "4",
-      "tags": "#NV"
-    },
-    {
       "codigo": "4686",
       "descricao": "BRINCO FIO E ESPIRAL",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -975,19 +910,6 @@
       "dataUltimaEntrada": "29/07/2026",
       "subcategoria_id": "10",
       "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6235",
-      "descricao": "BRINCO DUAS GOTAS CURVAS",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6235.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "59,90",
-      "precoConsignado": "69,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "09/06/2026",
-      "subcategoria_id": "7",
-      "tags": "#NV"
     },
     {
       "codigo": "6180",
@@ -1075,19 +997,6 @@
       "dataUltimaEntrada": "29/05/2026",
       "subcategoria_id": "9",
       "tags": "#NV#DT"
-    },
-    {
-      "codigo": "3202",
-      "descricao": "BRINCO EAR CUFF 3 GOTAS CRISTAL",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "3202.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/05/2026",
-      "subcategoria_id": "12",
-      "tags": "#DT#NV"
     },
     {
       "codigo": "6161",
@@ -1315,18 +1224,6 @@
       "tags": "#IF"
     },
     {
-      "codigo": "5961",
-      "descricao": "BRINCO EAR CUFF MINI COLORS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5961.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "59,90",
-      "precoConsignado": "64,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "07/03/2026",
-      "subcategoria_id": "12"
-    },
-    {
       "codigo": "5959",
       "descricao": "BRINCO DUO BORBOLETA COM PONTO DE LUZ TAM PP",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1399,19 +1296,6 @@
       "pastaFotos": "Catalogos/Brincos/",
       "precoOferta": "49,90",
       "precoConsignado": "59,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "22/02/2026",
-      "subcategoria_id": "3",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "5913",
-      "descricao": "BRINCO ARGOLA CLICK CRAVEJADA 1 FILEIRA CRISTAL 14MM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5913.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "22/02/2026",
       "subcategoria_id": "3",
@@ -1606,18 +1490,6 @@
       "subcategoria_id": "7"
     },
     {
-      "codigo": "5622",
-      "descricao": "BRINCO GOTA CONVEXA TRABALHADA TAM G",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5622.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "74,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "22/11/2025",
-      "subcategoria_id": "7"
-    },
-    {
       "codigo": "5606",
       "descricao": "BRINCO TRIÂNGULO E LOSANGOS 2 BANHOS",
       "tipo": "Semijoia banhada a 2 Banhos",
@@ -1650,18 +1522,6 @@
       "precoOferta": "62,90",
       "precoConsignado": "92,90",
       "banho": "Ródio Branco",
-      "dataUltimaEntrada": "20/11/2025",
-      "subcategoria_id": "7"
-    },
-    {
-      "codigo": "5582",
-      "descricao": "BRINCO ORGÂNICO MEIO DISCO",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5582.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "62,90",
-      "precoConsignado": "92,90",
-      "banho": "Ouro 18k",
       "dataUltimaEntrada": "20/11/2025",
       "subcategoria_id": "7"
     },
@@ -1714,18 +1574,6 @@
       "dataUltimaEntrada": "15/11/2025",
       "subcategoria_id": "4",
       "tags": "#BN"
-    },
-    {
-      "codigo": "5519",
-      "descricao": "BRINCO ARGOLA CLICK FUROS HEXAGONOS TAM P",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5519.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "39,90",
-      "precoConsignado": "62,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "15/11/2025",
-      "subcategoria_id": "2"
     },
     {
       "codigo": "5516",
@@ -1997,18 +1845,6 @@
       "dataUltimaEntrada": "19/10/2025",
       "subcategoria_id": "9",
       "tags": "#IF"
-    },
-    {
-      "codigo": "5116",
-      "descricao": "BRINCO EAR CUFF 2 CORAÇÃOES LISO E CRAVEJADO",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5116.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "42,90",
-      "precoConsignado": "69,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "19/10/2025",
-      "subcategoria_id": "12"
     },
     {
       "codigo": "5112",
@@ -2336,18 +2172,6 @@
       "subcategoria_id": "8"
     },
     {
-      "codigo": "4879",
-      "descricao": "BRINCO GOTA / FIO E 3 PÉROLAS",
-      "tipo": "Semijoia banhada a Ródio Branco",
-      "imagem": "4879.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "69,90",
-      "precoConsignado": "109,90",
-      "banho": "Ródio Branco",
-      "dataUltimaEntrada": "12/09/2025",
-      "subcategoria_id": "10"
-    },
-    {
       "codigo": "4876",
       "descricao": "BRINCO TRIO PÉROLA BRANCA",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -2410,19 +2234,6 @@
       "dataUltimaEntrada": "10/08/2025",
       "subcategoria_id": "7",
       "tags": "#BN"
-    },
-    {
-      "codigo": "4786",
-      "descricao": "BRINCO EAR HOOK 6 FIOS CRAVEJADOS CRISTAL E COLORS - LUXO",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "4786.jpg",
-      "pastaFotos": "Catalogos/Brincos/",
-      "precoOferta": "169,90",
-      "precoConsignado": "189,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "10/08/2025",
-      "subcategoria_id": "13",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "4784",
