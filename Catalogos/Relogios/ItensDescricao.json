@@ -146,17 +146,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "5683",
-      "descricao": "RELOGIO INSPIRAÇÃO CART. 1ª LINHA - 2 BANHOS",
-      "imagem": "5683.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox Dourado",
-      "dataUltimaEntrada": "27/11/2026",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6721",
       "descricao": "RELOGIO TAG HEUER CARRERA AZUL - PULSEIRA BORRACHA",
       "imagem": "6721.jpg",
@@ -179,18 +168,6 @@
       "dataUltimaEntrada": "26/11/2026",
       "subcategoria_id": "18",
       "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6647",
-      "descricao": "RELOGIO UNISSEX REDONDO CLÁSSICO - FUNDO BRANCO",
-      "imagem": "6647.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "29/10/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV"
     },
     {
       "codigo": "6589",
@@ -251,6 +228,18 @@
       "dataUltimaEntrada": "18/09/2026",
       "subcategoria_id": "14",
       "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6418",
+      "descricao": "RELOGIO TOMMY MASCULINO - COM MARCAÇÃO DE DIA",
+      "imagem": "6418.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "129,90",
+      "precoConsignado": "149,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "02/08/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV"
     },
     {
       "codigo": "6370",
