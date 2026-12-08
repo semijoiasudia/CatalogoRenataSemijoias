@@ -134,18 +134,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6723",
-      "descricao": "RELOGIO CASIO RETANGULAR - FUNDO ROSA - ALGARISMOS",
-      "imagem": "6723.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "27/11/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV"
-    },
-    {
       "codigo": "6721",
       "descricao": "RELOGIO TAG HEUER CARRERA AZUL - PULSEIRA BORRACHA",
       "imagem": "6721.jpg",
@@ -170,9 +158,33 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6693",
+      "descricao": "RELOGIO BRACELETE QUADRADO FUNDO PRETO",
+      "imagem": "6693.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "129,90",
+      "precoConsignado": "159,90",
+      "banho": "Cor Prata",
+      "dataUltimaEntrada": "02/11/2026",
+      "subcategoria_id": "14",
+      "tags": "#NV"
+    },
+    {
       "codigo": "6589",
       "descricao": "RELOGIO UNISSEX QUADRADO CLÁSSICO - 2 BANHOS",
       "imagem": "6589.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "30/09/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6588",
+      "descricao": "RELOGIO UNISSEX QUADRADO CLÁSSICO - FUNDO DOURADO",
+      "imagem": "6588.jpg",
       "pastaFotos": "Catalogos/Relogios/",
       "precoOferta": "149,90",
       "precoConsignado": "169,90",
@@ -209,6 +221,18 @@
       "codigo": "6570",
       "descricao": "RELOGIO BRACELETE INSP OVAL LISO - FUNDO CINZA",
       "imagem": "6570.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "129,90",
+      "precoConsignado": "159,90",
+      "banho": "Cor Ouro",
+      "dataUltimaEntrada": "28/09/2026",
+      "subcategoria_id": "14",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6371",
+      "descricao": "RELOGIO BRACELETE INSP CARTIER LISO",
+      "imagem": "6371.jpg",
       "pastaFotos": "Catalogos/Relogios/",
       "precoOferta": "129,90",
       "precoConsignado": "159,90",
