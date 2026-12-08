@@ -2,6 +2,46 @@
   "categoria": "BRINCO",
   "produtos": [
     {
+      "codigo": "6744",
+      "descricao": "BRINCO 2 PONTOS DE LUZ 8 E 6MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6744.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "129,90",
+      "precoConsignado": "149,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/12/2026",
+      "subcategoria_id": "19",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "5607",
+      "descricao": "BRINCO FLOR 2 EM 1 - 2 BANHOS",
+      "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "5607.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "109,90",
+      "precoConsignado": "139,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "08/12/2026",
+      "subcategoria_id": "7",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "3501",
+      "descricao": "BRINCO GOTA BOLD M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "3501.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/12/2026",
+      "subcategoria_id": "7",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "6740",
       "descricao": "BRINCO 2 EM 1 MOEDAS ORGANICAS 2 BANHOS",
       "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
@@ -1290,6 +1330,19 @@
       "tags": "#NV"
     },
     {
+      "codigo": "6056",
+      "descricao": "BRINCO TRIO ARGOLINHA CRAVEJADA COLORS PP/P/M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6056.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "29/07/2026",
+      "subcategoria_id": "22",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "5521",
       "descricao": "BRINCO ARGOLA CLICK TRABALHADA TAM M",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1327,6 +1380,19 @@
       "dataUltimaEntrada": "09/06/2026",
       "subcategoria_id": "7",
       "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6198",
+      "descricao": "BRINCO ARGOLA TRANQUETA COM FLOR COLORS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6198.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "09/06/2026",
+      "subcategoria_id": "2",
+      "tags": "#DT"
     },
     {
       "codigo": "6180",
@@ -1995,6 +2061,7 @@
     {
       "codigo": "5606",
       "descricao": "BRINCO TRIÂNGULO E LOSANGOS 2 BANHOS",
+      "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
       "tipo": "Semijoia banhada a 2 Banhos",
       "imagem": "5606.jpg",
       "pastaFotos": "Catalogos/Brincos/",
@@ -2015,6 +2082,19 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "20/11/2025",
       "subcategoria_id": "30"
+    },
+    {
+      "codigo": "5594",
+      "descricao": "BRINCO TRIO ARGOLA CLICK ESFERAS",
+      "tipo": "Semijoia banhada a Ródio Branco",
+      "imagem": "5594.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "69,90",
+      "precoConsignado": "102,00",
+      "banho": "Ródio Branco",
+      "dataUltimaEntrada": "20/11/2025",
+      "subcategoria_id": "21",
+      "tags": "#NV"
     },
     {
       "codigo": "5583",
@@ -3131,6 +3211,18 @@
       "subcategoria_id": "9"
     },
     {
+      "codigo": "3471",
+      "descricao": "BRINCO EAR CUFF PONTOS DE LUZ REDONDOS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "3471.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "39,90",
+      "precoConsignado": "64,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "30/05/2025",
+      "subcategoria_id": "12"
+    },
+    {
       "codigo": "3450",
       "descricao": "BRINCO BOTAO FLOR M",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -3289,6 +3381,18 @@
       "dataUltimaEntrada": "08/01/2025",
       "subcategoria_id": "9",
       "tags": "#IF"
+    },
+    {
+      "codigo": "3894",
+      "descricao": "BRINCO ARGOLA 2 FILEIRAS ZIRCONIAS COLORIDAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "3894.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "69,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "06/01/2025",
+      "subcategoria_id": "3"
     },
     {
       "codigo": "3703",

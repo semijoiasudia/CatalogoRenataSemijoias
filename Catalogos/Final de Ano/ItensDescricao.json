@@ -2,6 +2,19 @@
   "categoria": "Final de Ano",
   "produtos": [
     {
+      "codigo": "6744",
+      "descricao": "BRINCO 2 PONTOS DE LUZ 8 E 6MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6744.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "129,90",
+      "precoConsignado": "149,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "19"
+    },
+    {
       "codigo": "6741",
       "descricao": "RELOGIO BRACELETE QUADRADO INSPIRAÇÃO",
       "imagem": "6741.jpg",
@@ -328,6 +341,20 @@
       "tags": "#NV#DT#EX#FA"
     },
     {
+      "codigo": "5607",
+      "descricao": "BRINCO FLOR 2 EM 1 - 2 BANHOS",
+      "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "5607.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "109,90",
+      "precoConsignado": "139,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "7"
+    },
+    {
       "codigo": "3731",
       "descricao": "CHOKER CORDAO BAIANO 3MM 35+10CM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -338,6 +365,19 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "20/11/2025",
       "tags": "#FA"
+    },
+    {
+      "codigo": "3501",
+      "descricao": "BRINCO GOTA BOLD M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "3501.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#FA#EX",
+      "subcategoria_id": "7"
     }
   ]
 }

@@ -2,6 +2,19 @@
   "categoria": "Destaques",
   "produtos": [
     {
+      "codigo": "6744",
+      "descricao": "BRINCO 2 PONTOS DE LUZ 8 E 6MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6744.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "129,90",
+      "precoConsignado": "149,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "19"
+    },
+    {
       "codigo": "6740",
       "descricao": "BRINCO 2 EM 1 MOEDAS ORGANICAS 2 BANHOS",
       "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
@@ -911,6 +924,18 @@
       "subcategoria_id": "10"
     },
     {
+      "codigo": "6514",
+      "descricao": "PULSEIRA TIFFANYS 4MM COLORIDAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6514.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "26/08/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6510",
       "descricao": "CHOKER ELOS TRABALHADOS E ESFERA 10MM 36+5CM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1549,6 +1574,19 @@
       "subcategoria_id": "9"
     },
     {
+      "codigo": "6198",
+      "descricao": "BRINCO ARGOLA TRANQUETA COM FLOR COLORS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6198.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "09/06/2026",
+      "tags": "#DT",
+      "subcategoria_id": "2"
+    },
+    {
       "codigo": "6162",
       "descricao": "BRINCO FLOR 5 PÉTALAS CRAVEJADAS COLORS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1562,6 +1600,18 @@
       "subcategoria_id": "9"
     },
     {
+      "codigo": "6155",
+      "descricao": "BRACELETE INOX BRACELETE PREGO COM PEDRAS CRISTAL",
+      "tipo": "Aço Inox",
+      "imagem": "6155.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "59,90",
+      "precoConsignado": "69,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "29/07/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6152",
       "descricao": "INOX COLAR 5 TREVOS BRANCOS PEROLADO 13MM 40+5CM",
       "tipo": "Aço Inox",
@@ -1571,6 +1621,18 @@
       "precoConsignado": "69,90",
       "banho": "Inox Dourado",
       "dataUltimaEntrada": "21/05/2026",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6113",
+      "descricao": "PULSEIRA BOLINHAS E 2 PINGENTES DE CORAÇÃO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6113.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "79,90",
+      "precoConsignado": "89,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "05/05/2026",
       "tags": "#NV#DT"
     },
     {
@@ -1623,6 +1685,19 @@
       "dataUltimaEntrada": "21/04/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "2"
+    },
+    {
+      "codigo": "6056",
+      "descricao": "BRINCO TRIO ARGOLINHA CRAVEJADA COLORS PP/P/M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6056.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "29/07/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "22"
     },
     {
       "codigo": "6055",
@@ -1724,6 +1799,20 @@
       "tags": "#NV#DT#EX#FA"
     },
     {
+      "codigo": "5607",
+      "descricao": "BRINCO FLOR 2 EM 1 - 2 BANHOS",
+      "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "5607.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "139,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#EX#FA",
+      "subcategoria_id": "7"
+    },
+    {
       "codigo": "5217",
       "descricao": "COLAR MEDALHA PAI NOSSO 47CM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1771,6 +1860,18 @@
       "dataUltimaEntrada": "19/10/2025",
       "tags": "#NV#DT",
       "subcategoria_id": "9"
+    },
+    {
+      "codigo": "5087",
+      "descricao": "ANEL ARO CRAVEJADO E FLOR CRAVEJADA CRISTAL",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "5087.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "64,90",
+      "precoConsignado": "99,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "18/10/2025",
+      "tags": "#NV#DT"
     },
     {
       "codigo": "5071",
@@ -1935,6 +2036,19 @@
       "dataUltimaEntrada": "18/11/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "10"
+    },
+    {
+      "codigo": "3501",
+      "descricao": "BRINCO GOTA BOLD M",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "3501.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "129,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#FA#EX",
+      "subcategoria_id": "7"
     },
     {
       "codigo": "3374",
