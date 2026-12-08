@@ -2,6 +2,54 @@
   "categoria": "ANEL",
   "produtos": [
     {
+      "codigo": "6748",
+      "descricao": "ANEL REGULÁVEL SOLITÁRIO PONTO DE LUZ CRISTAL",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6748.jpg",
+      "pastaFotos": "Catalogos/Aneis/",
+      "precoOferta": "59,90",
+      "precoConsignado": "69,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#FA"
+    },
+    {
+      "codigo": "6747",
+      "descricao": "ANEL CORAÇÃO LISO LEVE DOBRA - TAMANHOS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6747.jpg",
+      "pastaFotos": "Catalogos/Aneis/",
+      "precoOferta": "49,90",
+      "precoConsignado": "59,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6746",
+      "descricao": "ANEL REGULÁVEL 2 ESFERAS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6746.jpg",
+      "pastaFotos": "Catalogos/Aneis/",
+      "precoOferta": "59,90",
+      "precoConsignado": "79,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
+      "codigo": "6745",
+      "descricao": "ANEL REGULÁVEL FORMATO GOTA LISA",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6745.jpg",
+      "pastaFotos": "Catalogos/Aneis/",
+      "precoOferta": "89,90",
+      "precoConsignado": "102,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#FA#DT"
+    },
+    {
       "codigo": "6738",
       "descricao": "ANEL REGULÁVEL DEDINHO FORMATO NAVETE",
       "tipo": "Semijoia banhada a Ouro 18k",

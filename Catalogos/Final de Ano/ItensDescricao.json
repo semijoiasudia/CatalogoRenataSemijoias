@@ -2,6 +2,42 @@
   "categoria": "Final de Ano",
   "produtos": [
     {
+      "codigo": "6748",
+      "descricao": "ANEL REGULÁVEL SOLITÁRIO PONTO DE LUZ CRISTAL",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6748.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "59,90",
+      "precoConsignado": "69,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#FA"
+    },
+    {
+      "codigo": "6746",
+      "descricao": "ANEL REGULÁVEL 2 ESFERAS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6746.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "59,90",
+      "precoConsignado": "79,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
+      "codigo": "6745",
+      "descricao": "ANEL REGULÁVEL FORMATO GOTA LISA",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6745.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "89,90",
+      "precoConsignado": "102,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#FA#DT"
+    },
+    {
       "codigo": "6744",
       "descricao": "BRINCO 2 PONTOS DE LUZ 8 E 6MM",
       "tipo": "Semijoia banhada a Ouro 18k",
