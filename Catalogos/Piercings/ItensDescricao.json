@@ -2,18 +2,6 @@
   "categoria": "PIERCING",
   "produtos": [
     {
-      "codigo": "6489",
-      "descricao": "PIERCING FAKE 4 FIOS E CORRENTE DUPLA",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6489.jpg",
-      "pastaFotos": "Catalogos/Piercings/",
-      "precoOferta": "49,90",
-      "precoConsignado": "52,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "14/08/2026",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6488",
       "descricao": "PIERCING FAKE PÉROLAS BRANCAS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -57,17 +45,6 @@
       "precoOferta": "32,90",
       "precoConsignado": "39,90",
       "banho": "Ouro 18k",
-      "dataUltimaEntrada": "14/11/2025"
-    },
-    {
-      "codigo": "5471",
-      "descricao": "PIERCING FAKE ZIRCÔNIA QUADRADA CRISTAL",
-      "tipo": "Semijoia banhada a Ródio Branco",
-      "imagem": "5471.jpg",
-      "pastaFotos": "Catalogos/Piercings/",
-      "precoOferta": "29,90",
-      "precoConsignado": "44,90",
-      "banho": "Ródio Branco",
       "dataUltimaEntrada": "14/11/2025"
     },
     {
