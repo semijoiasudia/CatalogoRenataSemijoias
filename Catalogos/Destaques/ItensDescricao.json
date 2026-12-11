@@ -2,6 +2,18 @@
   "categoria": "Destaques",
   "produtos": [
     {
+      "codigo": "6755",
+      "descricao": "CHOKER ARO 3MM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6755.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "6746",
       "descricao": "ANEL REGULÁVEL 2 ESFERAS",
       "tipo": "Semijoia banhada a Prata",
@@ -1523,6 +1535,18 @@
       "dataUltimaEntrada": "02/03/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "26"
+    },
+    {
+      "codigo": "5835",
+      "descricao": "RELOGIO CASIO UNISSEX QUADRADO - PRETO",
+      "imagem": "5835.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
     },
     {
       "codigo": "5638",

@@ -2,6 +2,18 @@
   "categoria": "Novidades",
   "produtos": [
     {
+      "codigo": "6755",
+      "descricao": "CHOKER ARO 3MM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6755.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "6748",
       "descricao": "ANEL REGULÁVEL SOLITÁRIO PONTO DE LUZ CRISTAL",
       "tipo": "Semijoia banhada a Prata",
@@ -2811,6 +2823,18 @@
       "banho": "Inox",
       "dataUltimaEntrada": "07/02/2026",
       "tags": "#NV"
+    },
+    {
+      "codigo": "5835",
+      "descricao": "RELOGIO CASIO UNISSEX QUADRADO - PRETO",
+      "imagem": "5835.jpg",
+      "pastaFotos": "Catalogos/Novidades/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
     },
     {
       "codigo": "5735",

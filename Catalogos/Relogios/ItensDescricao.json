@@ -2,6 +2,18 @@
   "categoria": "RELOGIO",
   "produtos": [
     {
+      "codigo": "5835",
+      "descricao": "RELOGIO CASIO UNISSEX QUADRADO - PRETO",
+      "imagem": "5835.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "11/12/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6741",
       "descricao": "RELOGIO BRACELETE QUADRADO INSPIRAÇÃO",
       "imagem": "6741.jpg",

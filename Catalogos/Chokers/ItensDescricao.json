@@ -2,6 +2,18 @@
   "categoria": "CHOKER",
   "produtos": [
     {
+      "codigo": "6755",
+      "descricao": "CHOKER ARO 3MM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6755.jpg",
+      "pastaFotos": "Catalogos/Chokers/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "5638",
       "descricao": "CHOKER ARO 3MM",
       "tipo": "Semijoia banhada a Ouro 18k",
