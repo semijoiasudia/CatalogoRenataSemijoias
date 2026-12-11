@@ -2,6 +2,18 @@
   "categoria": "Exclusivos",
   "produtos": [
     {
+      "codigo": "6761",
+      "descricao": "CONJUNTO ORGÂNICO VAZADO 46CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6761.jpg",
+      "pastaFotos": "Catalogos/Exclusivos/",
+      "precoOferta": "149,90",
+      "precoConsignado": "179,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "6755",
       "descricao": "CHOKER ARO 3MM",
       "tipo": "Semijoia banhada a Prata",

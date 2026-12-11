@@ -2,6 +2,18 @@
   "categoria": "CONJUNTO",
   "produtos": [
     {
+      "codigo": "6761",
+      "descricao": "CONJUNTO ORGÂNICO VAZADO 46CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6761.jpg",
+      "pastaFotos": "Catalogos/Conjuntos/",
+      "precoOferta": "149,90",
+      "precoConsignado": "179,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "6608",
       "descricao": "CONJUNTO FIO DE NYLON PONTO DE LUZ APEROL 8MM 39+5CM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -168,18 +180,6 @@
       "banho": "Prata",
       "dataUltimaEntrada": "09/08/2026",
       "tags": "#NV"
-    },
-    {
-      "codigo": "6436",
-      "descricao": "CONJUNTO GOTA AZUL TURQUESA BRINCO ARGOLA 45CM",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6436.jpg",
-      "pastaFotos": "Catalogos/Conjuntos/",
-      "precoOferta": "102,90",
-      "precoConsignado": "119,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "09/08/2026",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "6342",
