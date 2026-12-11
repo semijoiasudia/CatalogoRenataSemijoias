@@ -62,30 +62,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6732",
-      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO PRETO",
-      "imagem": "6732.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "159,90",
-      "precoConsignado": "179,90",
-      "banho": "Inox Dourado",
-      "dataUltimaEntrada": "27/11/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6729",
-      "descricao": "RELOGIO CASIO ILLUMINATOR DIGITAL MASCULINO",
-      "imagem": "6729.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "27/11/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6726",
       "descricao": "RELOGIO REDONDO ALGARISMOS E DETALHES EM BRANCO",
       "imagem": "6726.jpg",
@@ -134,18 +110,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6694",
-      "descricao": "RELOGIO BRACELETE QUADRADO FUNDO PRETO",
-      "imagem": "6694.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "129,90",
-      "precoConsignado": "159,90",
-      "banho": "Cor Ouro",
-      "dataUltimaEntrada": "02/11/2026",
-      "subcategoria_id": "14",
-      "tags": "#NV"
-    },
-    {
       "codigo": "6693",
       "descricao": "RELOGIO BRACELETE QUADRADO FUNDO PRETO",
       "imagem": "6693.jpg",
@@ -182,6 +146,18 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6264",
+      "descricao": "RELOGIO COM DETALHES EM PEDRAS CRISTAL - FUNDO PRETO",
+      "imagem": "6264.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "29/09/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6570",
       "descricao": "RELOGIO BRACELETE INSP OVAL LISO - FUNDO CINZA",
       "imagem": "6570.jpg",
@@ -202,18 +178,6 @@
       "precoConsignado": "159,90",
       "banho": "Cor Ouro",
       "dataUltimaEntrada": "28/09/2026",
-      "subcategoria_id": "14",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6055",
-      "descricao": "RELOGIO COBRA INSP FUNDO PRETO - LISO 3 VOLTAS",
-      "imagem": "6055.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "169,90",
-      "precoConsignado": "179,90",
-      "banho": "Cor Prata",
-      "dataUltimaEntrada": "18/09/2026",
       "subcategoria_id": "14",
       "tags": "#NV#DT"
     },
@@ -252,17 +216,6 @@
       "dataUltimaEntrada": "19/06/2026",
       "subcategoria_id": "18",
       "tags": "#DT"
-    },
-    {
-      "codigo": "6256",
-      "descricao": "RELOGIO RETANGULAR FUNDO BRANCO",
-      "imagem": "6256.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "119,90",
-      "precoConsignado": "139,90",
-      "banho": "Cor Prata",
-      "dataUltimaEntrada": "11/06/2026",
-      "subcategoria_id": "18"
     },
     {
       "codigo": "6249",

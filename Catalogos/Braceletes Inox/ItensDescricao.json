@@ -2,15 +2,39 @@
   "categoria": "BRACELETE INOX",
   "produtos": [
     {
-      "codigo": "6715",
-      "descricao": "BRACELETE INOX 5 TREVOS COM PEDRAS CRISTAL",
+      "codigo": "6764",
+      "descricao": "BRACELETE INOX CORAÇÃO MADREPÉROLA E PEDRAS CRISTAL",
       "tipo": "Aço Inox",
-      "imagem": "6715.jpg",
+      "imagem": "6764.jpg",
       "pastaFotos": "Catalogos/Braceletes Inox/",
       "precoOferta": "59,90",
       "precoConsignado": "69,90",
       "banho": "Inox Dourado",
-      "dataUltimaEntrada": "22/11/2026",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6716",
+      "descricao": "BRACELETE INOX GOTAS ZIRCÔNIAS E LISAS",
+      "tipo": "Aço Inox",
+      "imagem": "6716.jpg",
+      "pastaFotos": "Catalogos/Braceletes Inox/",
+      "precoOferta": "59,90",
+      "precoConsignado": "69,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#FA"
+    },
+    {
+      "codigo": "6574",
+      "descricao": "BRACELETE INOX LISO LARGO",
+      "tipo": "Aço Inox",
+      "imagem": "6574.jpg",
+      "pastaFotos": "Catalogos/Braceletes Inox/",
+      "precoOferta": "49,90",
+      "precoConsignado": "59,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "11/12/2026",
       "tags": "#NV"
     },
     {
@@ -32,18 +56,6 @@
       "imagem": "6573.jpg",
       "pastaFotos": "Catalogos/Braceletes Inox/",
       "precoOferta": "59,90",
-      "precoConsignado": "59,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "22/11/2026",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6568",
-      "descricao": "BRACELETE INOX BRACELETE PAI NOSSO",
-      "tipo": "Aço Inox",
-      "imagem": "6568.jpg",
-      "pastaFotos": "Catalogos/Braceletes Inox/",
-      "precoOferta": "49,90",
       "precoConsignado": "59,90",
       "banho": "Inox",
       "dataUltimaEntrada": "22/11/2026",
@@ -74,17 +86,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "5826",
-      "descricao": "BRACELETE INOX BRACELETE PREGO INSPIRAÇÃO",
-      "tipo": "Aço Inox",
-      "imagem": "5826.jpg",
-      "pastaFotos": "Catalogos/Braceletes Inox/",
-      "precoOferta": "59,90",
-      "precoConsignado": "59,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "22/11/2026"
-    },
-    {
       "codigo": "6393",
       "descricao": "BRACELETE INOX BRACELETE 2 MEDALHAS SÃO BENTO",
       "tipo": "Aço Inox",
@@ -94,18 +95,6 @@
       "precoConsignado": "59,90",
       "banho": "Inox Dourado",
       "dataUltimaEntrada": "18/09/2026",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6292",
-      "descricao": "BRACELETE INOX BRACELETE INSP. V",
-      "tipo": "Aço Inox",
-      "imagem": "6292.jpg",
-      "pastaFotos": "Catalogos/Braceletes Inox/",
-      "precoOferta": "59,90",
-      "precoConsignado": "69,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "26/06/2026",
       "tags": "#NV"
     },
     {
