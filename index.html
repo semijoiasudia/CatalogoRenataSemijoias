@@ -1790,6 +1790,7 @@
                         <option value="highestPrice">Maior preço</option>
                         <option value="lowestPrice">Menor preço</option>
                         <option value="campaign" hidden>Ordem da campanha</option>
+                        <option value="selecao" hidden>Ordem do link</option>
                     </select>
                 </div>
             </div>
@@ -1927,6 +1928,11 @@
         let cart = [];
         let modalAbortController = null;
         let currentCategory = '';
+        const parametroCodigos = getQueryParam('codigos');
+        const codigosSelecao = new Set((parametroCodigos || '').split(',')
+            .map(codigo => codigo.trim()).filter(codigo => /^\d+$/.test(codigo)));
+        let exibindoSelecao = false;
+        let carregamentoAtual = 0;
         let isCategoryChanging = false;
 
         // Configurações globais
@@ -2727,7 +2733,7 @@
         // Agora cada categoria é carregada individualmente quando selecionada
 
         // Carregar produtos para uma categoria específica através do seu JSON
-        async function loadProductsForCategory(categoryDir, categoryName) {
+        async function loadProductsForCategory(categoryDir, categoryName, detalhes, codigos = null) {
             try {
                 const jsonUrl = `${categoryDir}/ItensDescricao.json`;
                 console.log(`Carregando produtos de: ${jsonUrl}`);
@@ -2736,7 +2742,7 @@
                 if (!response.ok) throw new Error(`Erro HTTP: ${response.status}`);
                 
                 const data = await response.json();
-                if (String(categoryName).trim().toLowerCase() === 'black friday' && produtosBlackNovember) {
+                if (!codigos && String(categoryName).trim().toLowerCase() === 'black friday' && produtosBlackNovember) {
                     const codigos = new Set(data.produtos.map(produto => String(produto.codigo)));
                     produtosBlackNovember.forEach(produto => {
                         const codigo = String(produto.codigo);
@@ -2749,7 +2755,10 @@
                 console.log(`Carregados ${data.produtos.length} produtos da categoria ${data.categoria || categoryName}`);
                 
                 // Adicionar os produtos ao objeto descricoes
-                data.produtos.forEach(produto => {
+                const produtos = codigos
+                    ? data.produtos.filter(produto => codigos.has(String(produto.codigo)))
+                    : data.produtos;
+                produtos.forEach(produto => {
                     const categoriaAtual = categoriasAtivas.find(
                         categoria => categoria.diretorio === categoryDir
                     );
@@ -2776,7 +2785,7 @@
                         precoDisplay = formatarPreco(precoNormal);
                     }
                     
-                    descricoes[produto.codigo] = {
+                    detalhes[produto.codigo] = {
                         descricao: produto.descricao,
                         descricaoCompleta: produto.descricaoCompleta || "",
                         tipo: produto.tipo || "", // Adicionando o tipo ao objeto
@@ -2805,14 +2814,34 @@
                     };
                 });
                 
-                return data.produtos;
+                return produtos;
             } catch (error) {
                 console.error(`Erro ao carregar produtos da categoria ${categoryName}: ${error}`);
                 return [];
             }
         }
 
-        // Modificar a função loadCategories para criar botões em vez do dropdown
+        async function carregarSelecao(detalhes) {
+            if (!codigosSelecao.size) return [];
+            const listas = await Promise.all(categoriasAtivas.map(async categoria => {
+                const detalhesDaCategoria = {};
+                const produtos = await loadProductsForCategory(categoria.diretorio, categoria.name,
+                    detalhesDaCategoria, codigosSelecao);
+                return { produtos, detalhesDaCategoria };
+            }));
+            const encontrados = new Map();
+            for (const { produtos, detalhesDaCategoria } of listas) {
+                for (const produto of produtos) {
+                    const codigo = String(produto.codigo);
+                    if (!encontrados.has(codigo)) {
+                        encontrados.set(codigo, produto);
+                        detalhes[codigo] = detalhesDaCategoria[codigo];
+                    }
+                }
+            }
+            return Array.from(codigosSelecao, codigo => encontrados.get(codigo)).filter(Boolean);
+        }
+
         async function loadCategories() {
             console.log('Iniciando loadCategories');
             try {
@@ -2823,19 +2852,27 @@
                 const categoriesContainer = document.getElementById('categories-container');
                 categoriesContainer.innerHTML = ''; // Limpar o container
                 
-                // Ordenar as categorias por nome antes de criar os botões
-                categoriasAtivas.sort((a, b) => a.name.localeCompare(b.name));
-                
                 // Criar botões para cada categoria ativa
                 const blackFridayAtiva = blackFridayCarregada;
-                categoriasAtivas.forEach(categoria => {
-                    if (blackFridayAtiva && produtosBlackNovember &&
+                const abas = [...categoriasAtivas];
+                const abaSelecao = { name: getQueryParam('titulo')?.trim() || 'Seleção' };
+                if (parametroCodigos !== null) abas.push(abaSelecao);
+                abas.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR', { sensitivity: 'base' }));
+                let botaoSelecao = null;
+                abas.forEach(categoria => {
+                    const selecao = categoria === abaSelecao;
+                    if (!selecao && blackFridayAtiva && produtosBlackNovember &&
                         String(categoria.name || '').trim().toLowerCase() === 'black november') return;
                     const button = document.createElement('button');
+                    if (selecao) botaoSelecao = button;
                     button.className = 'category-btn';
-                    button.innerHTML = `<span class="icon icon-gem"></span> ${categoria.name}`;
-                    button.dataset.category = categoria.name;
-                    button.dataset.diretorio = categoria.diretorio;
+                    const icone = document.createElement('span');
+                    icone.className = 'icon icon-gem';
+                    button.append(icone, ' ' + categoria.name);
+                    if (!selecao) {
+                        button.dataset.category = categoria.name;
+                        button.dataset.diretorio = categoria.diretorio;
+                    }
                     
                     button.addEventListener('click', function() {
                         // Remover classe 'active' de todos os botões
@@ -2850,16 +2887,30 @@
                         centerButtonInView(this);
                         
                         // Carregar imagens da categoria selecionada
-                        const categoryDir = this.dataset.diretorio;
-                        const categoryName = this.textContent.replace('<span class="icon icon-gem"></span> ', '');
+                        const categoryDir = categoria.diretorio;
+                        const categoryName = selecao ? '' : categoria.name;
                         
                         console.log(`Categoria selecionada: ${categoryName} (${categoryDir})`);
-                        atualizarOrdenacaoDaCategoria(categoryName);
+                        exibindoSelecao = selecao;
+                        const sortFilter = document.getElementById('sortFilter');
+                        sortFilter.disabled = selecao;
+                        sortFilter.querySelector('[value="selecao"]').hidden = !selecao;
+                        if (selecao) {
+                            sortFilter.value = 'selecao';
+                        } else {
+                            sortFilter.value = currentSort;
+                            atualizarOrdenacaoDaCategoria(categoryName);
+                        }
                         loadImages(categoryDir, categoryName);
                     });
                     
                     categoriesContainer.appendChild(button);
                 });
+
+                if (botaoSelecao) {
+                    botaoSelecao.click();
+                    return;
+                }
 
                 // Carregar a categoria inicial seguindo a ordem de prioridade:
                 // 1. Parâmetro na URL
@@ -3040,17 +3091,23 @@
             console.log(`Iniciando loadImages para: ${categoryName} (${categoryDir})`);
             
             currentCategory = categoryName;
+            const carregamento = ++carregamentoAtual;
             const banhosNaCategoria = new Set();
             currentPage = 1;
             allFilesBackup = [];
 
             try {
                 // Carregar produtos da categoria
-                const produtos = await loadProductsForCategory(categoryDir, categoryName);
+                const detalhes = {};
+                const produtos = exibindoSelecao ? await carregarSelecao(detalhes)
+                    : await loadProductsForCategory(categoryDir, categoryName, detalhes);
+                if (carregamento !== carregamentoAtual) return;
+                Object.assign(descricoes, detalhes);
                 
                 if (produtos.length === 0) {
                     console.warn(`Nenhum produto encontrado para a categoria ${categoryName}`);
                     allFiles = [];
+                    criarDropdownBanhos(banhosNaCategoria);
                     displayPage(currentPage, banhosNaCategoria);
                     return;
                 }
@@ -3091,6 +3148,11 @@
                 const banho = (descricoes[codigo] && descricoes[codigo].banho) || '';
                 return currentBanho === 'todos' || banho === currentBanho;
             });
+
+            if (exibindoSelecao) {
+                currentVisibleFiles = filtered;
+                return filtered;
+            }
 
             const usarOrdemCampanha =
                 currentSort === 'campaign' && categoriaUsaOrdemCampanha(currentCategory);
@@ -3185,6 +3247,11 @@
             console.log('Itens a exibir:', paginatedFiles.length);
 
             if (paginatedFiles.length === 0) {
+                if (exibindoSelecao && allFiles.length === 0) {
+                    gallery.textContent = 'Nenhuma peça desta seleção está no catálogo';
+                    updatePagination();
+                    return;
+                }
                 const mensagemBanho = currentBanho === 'todos'
                     ? 'Nenhum produto encontrado nesta categoria'
                     : `Não há peças no banho de ${formatarNomeBanho(currentBanho)} nesta categoria`;
@@ -3193,7 +3260,7 @@
                 return;
             }
 
-            paginatedFiles.forEach(file => {
+            paginatedFiles.forEach((file, indiceNaPagina) => {
                 const codigo = file.codigo || file.name.split('.')[0];
                 const { descricao, descricaoCompleta, preco, precoCarrinho, banho, tipo, subcategoriaId, exclusivo, blackFriday, blackNovember, esquentaBlack } = descricoes[codigo] || {
                     descricao: "Descrição não disponível. Este ítem pode não estar disponível.", 
@@ -3212,7 +3279,7 @@
                 // Só haverá conteúdo se o ID existir em SubcategoriasExibicao.json.
                 // Portanto, subcategorias com MOSTRAR_DESCRICAO desativado ficam invisíveis.
                 const subcategoriaExibivel = obterSubcategoriaExibivel(subcategoriaId);
-                const indexInAll = currentVisibleFiles.findIndex(f => f.name === file.name);
+                const indexInAll = start + indiceNaPagina;
 
                 const item = document.createElement('div');
                 item.className = 'item';
