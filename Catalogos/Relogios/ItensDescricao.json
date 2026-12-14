@@ -158,18 +158,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6264",
-      "descricao": "RELOGIO COM DETALHES EM PEDRAS CRISTAL - FUNDO PRETO",
-      "imagem": "6264.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "159,90",
-      "precoConsignado": "179,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "29/09/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6570",
       "descricao": "RELOGIO BRACELETE INSP OVAL LISO - FUNDO CINZA",
       "imagem": "6570.jpg",
@@ -216,6 +204,18 @@
       "dataUltimaEntrada": "28/07/2026",
       "subcategoria_id": "14",
       "tags": "#NV"
+    },
+    {
+      "codigo": "6361",
+      "descricao": "RELOGIO CASIO OVAL PEQUENO - PRATA COM FUNDO PRETO",
+      "imagem": "6361.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "139,90",
+      "precoConsignado": "159,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "22/07/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
     },
     {
       "codigo": "6094",
