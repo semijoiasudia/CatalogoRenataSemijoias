@@ -2,6 +2,20 @@
   "categoria": "BRINCO",
   "produtos": [
     {
+      "codigo": "6743",
+      "descricao": "BRINCO BARRA E TRIÂNGULO TEXTURIZADO 2 BANHOS",
+      "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "6743.jpg",
+      "pastaFotos": "Catalogos/Brincos/",
+      "precoOferta": "119,90",
+      "precoConsignado": "139,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "08/12/2026",
+      "subcategoria_id": "6",
+      "tags": "#NV#EX#FA#DT"
+    },
+    {
       "codigo": "6742",
       "descricao": "BRINCO DUAS GOTAS ABAULADAS 2 BANHOS",
       "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
