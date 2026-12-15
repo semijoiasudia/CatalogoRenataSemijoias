@@ -2,6 +2,42 @@
   "categoria": "Final de Ano",
   "produtos": [
     {
+      "codigo": "6773",
+      "descricao": "PULSEIRA RIVIERA NAVETE CRISTAL 3X5MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6773.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "109,90",
+      "precoConsignado": "139,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "14/12/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6772",
+      "descricao": "CHOKER RIVIERA NAVETE CRISTAL 3X5MM 35+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6772.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "169,90",
+      "precoConsignado": "210,00",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "14/12/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6771",
+      "descricao": "CHOKER CORDAO BAIANO 2,5MM 40+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6771.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "14/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
       "codigo": "6770",
       "descricao": "PULSEIRA CORDÃO BAIANO 2,5MM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -33,6 +69,18 @@
       "pastaFotos": "Catalogos/Final de Ano/",
       "precoOferta": "159,90",
       "precoConsignado": "179,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
+      "codigo": "6754",
+      "descricao": "PULSEIRA RIVIERA NAVETE CRISTAL 3X5MM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6754.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
       "banho": "Prata",
       "dataUltimaEntrada": "11/12/2026",
       "tags": "#NV#DT#FA#EX"
@@ -72,6 +120,20 @@
       "banho": "Prata",
       "dataUltimaEntrada": "08/12/2026",
       "tags": "#NV#FA#DT"
+    },
+    {
+      "codigo": "6742",
+      "descricao": "BRINCO DUAS GOTAS ABAULADAS 2 BANHOS",
+      "descricaoCompleta": "Banhado a ródio branco e a ouro 18k.",
+      "tipo": "Semijoia banhada a 2 Banhos",
+      "imagem": "6742.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "129,90",
+      "precoConsignado": "159,90",
+      "banho": "2 Banhos",
+      "dataUltimaEntrada": "08/12/2026",
+      "tags": "#NV#DT#FA#EX",
+      "subcategoria_id": "6"
     },
     {
       "codigo": "6741",
@@ -411,6 +473,18 @@
       "dataUltimaEntrada": "08/12/2026",
       "tags": "#NV#DT#FA#EX",
       "subcategoria_id": "7"
+    },
+    {
+      "codigo": "2640",
+      "descricao": "PULSEIRA CORDAO BAIANO 4MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "2640.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "129,90",
+      "precoConsignado": "159,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "14/12/2026",
+      "tags": "#EX#NV#DT#FA"
     }
   ]
 }

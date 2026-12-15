@@ -2,6 +2,18 @@
   "categoria": "PULSEIRA",
   "produtos": [
     {
+      "codigo": "6773",
+      "descricao": "PULSEIRA RIVIERA NAVETE CRISTAL 3X5MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6773.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "109,90",
+      "precoConsignado": "139,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "14/12/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
       "codigo": "6770",
       "descricao": "PULSEIRA CORDÃO BAIANO 2,5MM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -11,6 +23,30 @@
       "precoConsignado": "129,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "14/12/2026",
+      "tags": "#NV#DT#FA#EX"
+    },
+    {
+      "codigo": "2640",
+      "descricao": "PULSEIRA CORDAO BAIANO 4MM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "2640.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "129,90",
+      "precoConsignado": "159,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "14/12/2026",
+      "tags": "#EX#NV#DT#FA"
+    },
+    {
+      "codigo": "6754",
+      "descricao": "PULSEIRA RIVIERA NAVETE CRISTAL 3X5MM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6754.jpg",
+      "pastaFotos": "Catalogos/Pulseiras/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "11/12/2026",
       "tags": "#NV#DT#FA#EX"
     },
     {
@@ -348,17 +384,6 @@
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "31/03/2026",
       "tags": "#NV"
-    },
-    {
-      "codigo": "5343",
-      "descricao": "PULSEIRA TIFFANYS VERDE ESMERALDA 16+7CM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "5343.jpg",
-      "pastaFotos": "Catalogos/Pulseiras/",
-      "precoOferta": "74,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "04/11/2025"
     },
     {
       "codigo": "4743",
