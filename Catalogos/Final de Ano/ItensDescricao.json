@@ -2,6 +2,30 @@
   "categoria": "Final de Ano",
   "produtos": [
     {
+      "codigo": "6776",
+      "descricao": "CONJUNTO GOTA CRISTAL 46CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6776.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "16/12/2026",
+      "tags": "#NV#FA#DT"
+    },
+    {
+      "codigo": "6775",
+      "descricao": "CHOKER TIFANNYS COLORS 35+5CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6775.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "16/12/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
       "codigo": "6773",
       "descricao": "PULSEIRA RIVIERA NAVETE CRISTAL 3X5MM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -224,18 +248,6 @@
       "dataUltimaEntrada": "03/12/2026",
       "tags": "#NV#DT#EX#FA",
       "subcategoria_id": "1"
-    },
-    {
-      "codigo": "6718",
-      "descricao": "ANEL REGULÁVEL SOLITÁRIO ZIRCÔNIA 10MM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6718.jpg",
-      "pastaFotos": "Catalogos/Final de Ano/",
-      "precoOferta": "109,90",
-      "precoConsignado": "129,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "25/11/2026",
-      "tags": "#NV#DT#EX#FA"
     },
     {
       "codigo": "6716",

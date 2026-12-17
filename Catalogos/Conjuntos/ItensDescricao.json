@@ -2,6 +2,18 @@
   "categoria": "CONJUNTO",
   "produtos": [
     {
+      "codigo": "6776",
+      "descricao": "CONJUNTO GOTA CRISTAL 46CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6776.jpg",
+      "pastaFotos": "Catalogos/Conjuntos/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "16/12/2026",
+      "tags": "#NV#FA#DT"
+    },
+    {
       "codigo": "6761",
       "descricao": "CONJUNTO ORGÂNICO VAZADO 46CM",
       "tipo": "Semijoia banhada a Prata",

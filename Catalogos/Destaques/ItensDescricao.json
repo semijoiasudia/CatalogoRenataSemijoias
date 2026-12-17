@@ -2,6 +2,30 @@
   "categoria": "Destaques",
   "produtos": [
     {
+      "codigo": "6776",
+      "descricao": "CONJUNTO GOTA CRISTAL 46CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6776.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "16/12/2026",
+      "tags": "#NV#FA#DT"
+    },
+    {
+      "codigo": "6775",
+      "descricao": "CHOKER TIFANNYS COLORS 35+5CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6775.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "16/12/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
       "codigo": "6773",
       "descricao": "PULSEIRA RIVIERA NAVETE CRISTAL 3X5MM",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -96,6 +120,18 @@
       "banho": "Prata",
       "dataUltimaEntrada": "11/12/2026",
       "tags": "#NV#DT#FA#EX"
+    },
+    {
+      "codigo": "6751",
+      "descricao": "COLAR PINGENTE CORAÇÃO CRAVEJADO COLORS 46+5CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6751.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "10/12/2026",
+      "tags": "#NV#DT"
     },
     {
       "codigo": "6746",
@@ -239,18 +275,6 @@
       "subcategoria_id": "3"
     },
     {
-      "codigo": "6718",
-      "descricao": "ANEL REGULÁVEL SOLITÁRIO ZIRCÔNIA 10MM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6718.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "109,90",
-      "precoConsignado": "129,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "25/11/2026",
-      "tags": "#NV#DT#EX#FA"
-    },
-    {
       "codigo": "6709",
       "descricao": "BRINCO TRIO ARGOLA CLICK RETANGULAR CRAVEJADA CRISTAL",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -340,19 +364,6 @@
       "dataUltimaEntrada": "02/11/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "2"
-    },
-    {
-      "codigo": "6689",
-      "descricao": "BRINCO PONTO DE LUZ CORAÇÃO E FIO",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6689.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "49,90",
-      "precoConsignado": "59,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "02/11/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "10"
     },
     {
       "codigo": "6688",
@@ -474,6 +485,18 @@
       "pastaFotos": "Catalogos/Destaques/",
       "precoOferta": "109,90",
       "precoConsignado": "139,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/11/2026",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6671",
+      "descricao": "COLAR TIFFANYS COLORIDAS 45+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6671.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "129,90",
+      "precoConsignado": "149,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "01/11/2026",
       "tags": "#NV#DT"
@@ -800,18 +823,6 @@
       "dataUltimaEntrada": "06/10/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "3"
-    },
-    {
-      "codigo": "6589",
-      "descricao": "RELOGIO UNISSEX QUADRADO CLÁSSICO - 2 BANHOS",
-      "imagem": "6589.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox Dourado",
-      "dataUltimaEntrada": "30/09/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "18"
     },
     {
       "codigo": "6580",
@@ -1266,18 +1277,6 @@
       "dataUltimaEntrada": "29/07/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "2"
-    },
-    {
-      "codigo": "6392",
-      "descricao": "BRACELETE INOX BRACELETE PAI NOSSO",
-      "tipo": "Aço Inox",
-      "imagem": "6392.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "49,90",
-      "precoConsignado": "59,90",
-      "banho": "Inox Dourado",
-      "dataUltimaEntrada": "22/11/2026",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "6371",

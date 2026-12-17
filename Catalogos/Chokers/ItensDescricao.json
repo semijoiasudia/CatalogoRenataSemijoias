@@ -2,6 +2,18 @@
   "categoria": "CHOKER",
   "produtos": [
     {
+      "codigo": "6775",
+      "descricao": "CHOKER TIFANNYS COLORS 35+5CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6775.jpg",
+      "pastaFotos": "Catalogos/Chokers/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "16/12/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
       "codigo": "6772",
       "descricao": "CHOKER RIVIERA NAVETE CRISTAL 3X5MM 35+5CM",
       "tipo": "Semijoia banhada a Ouro 18k",
