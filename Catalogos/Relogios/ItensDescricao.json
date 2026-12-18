@@ -2,6 +2,66 @@
   "categoria": "RELOGIO",
   "produtos": [
     {
+      "codigo": "6774",
+      "descricao": "RELOGIO CASIO UNISSEX QUADRADO - FUNDO PRETO",
+      "imagem": "6774.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox",
+      "dataUltimaEntrada": "16/12/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6765",
+      "descricao": "RELOGIO CASIO UNISSEX QUADRADO - FUNDO CINZA",
+      "imagem": "6765.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "11/12/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6763",
+      "descricao": "RELOGIO BRACELETE OVAL INSP CART. LISO FUNDO PRETO",
+      "imagem": "6763.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Cor Ouro",
+      "dataUltimaEntrada": "11/12/2026",
+      "subcategoria_id": "14",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6762",
+      "descricao": "RELOGIO BRACELETE COBRA",
+      "imagem": "6762.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Cor Prata",
+      "dataUltimaEntrada": "11/12/2026",
+      "subcategoria_id": "15",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6759",
+      "descricao": "RELOGIO REDONDO NÚMEROS COM PEDRAS 2 BANHOS",
+      "imagem": "6759.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "11/12/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6741",
       "descricao": "RELOGIO BRACELETE QUADRADO INSPIRAÇÃO",
       "imagem": "6741.jpg",
