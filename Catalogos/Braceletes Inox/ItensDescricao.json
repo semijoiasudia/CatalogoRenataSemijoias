@@ -2,6 +2,18 @@
   "categoria": "BRACELETE INOX",
   "produtos": [
     {
+      "codigo": "6766",
+      "descricao": "BRACELETE INOX ZIRCÔNIAS COR CRISTAL",
+      "tipo": "Aço Inox",
+      "imagem": "6766.jpg",
+      "pastaFotos": "Catalogos/Braceletes Inox/",
+      "precoOferta": "59,90",
+      "precoConsignado": "69,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "12/12/2026",
+      "tags": "#NV"
+    },
+    {
       "codigo": "6609",
       "descricao": "BRACELETE INOX BRACELETE INSPIRACAO CART. PEDRAS BAGUETE",
       "tipo": "Aço Inox",
@@ -46,18 +58,6 @@
       "precoConsignado": "59,90",
       "banho": "Inox Dourado",
       "dataUltimaEntrada": "11/12/2026",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "5880",
-      "descricao": "BRACELETE INOX BRACELETE INSPIRACAO CART. COM PEDRAS",
-      "tipo": "Aço Inox",
-      "imagem": "5880.jpg",
-      "pastaFotos": "Catalogos/Braceletes Inox/",
-      "precoOferta": "54,90",
-      "precoConsignado": "59,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "22/11/2026",
       "tags": "#NV"
     },
     {
