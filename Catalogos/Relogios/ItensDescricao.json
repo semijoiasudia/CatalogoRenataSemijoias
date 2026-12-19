@@ -122,6 +122,18 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6569",
+      "descricao": "RELOGIO BRACELETE INSP CARTIER LISO",
+      "imagem": "6569.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "129,90",
+      "precoConsignado": "159,90",
+      "banho": "Cor Prata",
+      "dataUltimaEntrada": "28/09/2026",
+      "subcategoria_id": "14",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6418",
       "descricao": "RELOGIO TOMMY MASCULINO - COM MARCAÇÃO DE DIA",
       "imagem": "6418.jpg",
@@ -131,6 +143,18 @@
       "banho": "Inox Dourado",
       "dataUltimaEntrada": "02/08/2026",
       "subcategoria_id": "18",
+      "tags": "#NV"
+    },
+    {
+      "codigo": "6364",
+      "descricao": "RELOGIO TREVO - PULS. ELÁSTICA - L. FASHION - FUNDO PRATA",
+      "imagem": "6364.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Cor Prata",
+      "dataUltimaEntrada": "22/07/2026",
+      "subcategoria_id": "14",
       "tags": "#NV"
     },
     {
@@ -178,6 +202,18 @@
       "dataUltimaEntrada": "19/06/2026",
       "subcategoria_id": "14",
       "tags": "#DT"
+    },
+    {
+      "codigo": "5978",
+      "descricao": "RELOGIO INSPIRAÇÃO CART. REDONDO - DOURADO",
+      "imagem": "5978.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "159,90",
+      "precoConsignado": "169,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "09/03/2026",
+      "subcategoria_id": "18",
+      "tags": "#NV"
     }
   ]
 }
