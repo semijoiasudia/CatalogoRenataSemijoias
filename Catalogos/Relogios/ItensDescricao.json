@@ -2,6 +2,18 @@
   "categoria": "RELOGIO",
   "produtos": [
     {
+      "codigo": "6780",
+      "descricao": "RELOGIO BRACELETE QUADRADO INSPIRAÇÃO",
+      "imagem": "6780.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "102,90",
+      "precoConsignado": "129,90",
+      "banho": "Cor Ouro",
+      "dataUltimaEntrada": "19/12/2026",
+      "subcategoria_id": "15",
+      "tags": "#NV"
+    },
+    {
       "codigo": "6774",
       "descricao": "RELOGIO CASIO UNISSEX QUADRADO - FUNDO PRETO",
       "imagem": "6774.jpg",
@@ -11,30 +23,6 @@
       "banho": "Inox",
       "dataUltimaEntrada": "16/12/2026",
       "subcategoria_id": "18",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6765",
-      "descricao": "RELOGIO CASIO UNISSEX QUADRADO - FUNDO CINZA",
-      "imagem": "6765.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox Dourado",
-      "dataUltimaEntrada": "11/12/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6763",
-      "descricao": "RELOGIO BRACELETE OVAL INSP CART. LISO FUNDO PRETO",
-      "imagem": "6763.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Cor Ouro",
-      "dataUltimaEntrada": "11/12/2026",
-      "subcategoria_id": "14",
       "tags": "#NV"
     },
     {
@@ -50,18 +38,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6759",
-      "descricao": "RELOGIO REDONDO NÚMEROS COM PEDRAS 2 BANHOS",
-      "imagem": "6759.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "159,90",
-      "precoConsignado": "179,90",
-      "banho": "Inox Dourado",
-      "dataUltimaEntrada": "11/12/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6741",
       "descricao": "RELOGIO BRACELETE QUADRADO INSPIRAÇÃO",
       "imagem": "6741.jpg",
@@ -72,30 +48,6 @@
       "dataUltimaEntrada": "03/12/2026",
       "subcategoria_id": "15",
       "tags": "#NV#FA"
-    },
-    {
-      "codigo": "6733",
-      "descricao": "RELOGIO CLÁSSICO QUADRADO ALGARISMOS FUNDO CINZA",
-      "imagem": "6733.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "159,90",
-      "precoConsignado": "179,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "27/11/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6725",
-      "descricao": "RELOGIO REDONDO ALGARISMOS E DETALHES EM MARROM",
-      "imagem": "6725.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "129,90",
-      "precoConsignado": "149,90",
-      "banho": "Cor Ouro",
-      "dataUltimaEntrada": "27/11/2026",
-      "subcategoria_id": "14",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "6721",
@@ -146,28 +98,16 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6647",
-      "descricao": "RELOGIO UNISSEX REDONDO CLÁSSICO - FUNDO BRANCO",
-      "imagem": "6647.jpg",
+      "codigo": "6587",
+      "descricao": "RELOGIO UNISSEX ANALÓGICO E DIGITAL QUADRADO FUNDO PRETO",
+      "imagem": "6587.jpg",
       "pastaFotos": "Catalogos/Relogios/",
       "precoOferta": "149,90",
       "precoConsignado": "169,90",
       "banho": "Inox",
-      "dataUltimaEntrada": "29/10/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV"
-    },
-    {
-      "codigo": "6590",
-      "descricao": "RELOGIO UNISSEX QUADRADO CLÁSSICO - FUNDO CINZA",
-      "imagem": "6590.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "149,90",
-      "precoConsignado": "169,90",
-      "banho": "Inox Dourado",
       "dataUltimaEntrada": "30/09/2026",
       "subcategoria_id": "18",
-      "tags": "#NV"
+      "tags": "#NV#DT"
     },
     {
       "codigo": "6581",
@@ -177,30 +117,6 @@
       "precoOferta": "129,90",
       "precoConsignado": "159,90",
       "banho": "Cor Prata",
-      "dataUltimaEntrada": "28/09/2026",
-      "subcategoria_id": "14",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6570",
-      "descricao": "RELOGIO BRACELETE INSP OVAL LISO - FUNDO CINZA",
-      "imagem": "6570.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "129,90",
-      "precoConsignado": "159,90",
-      "banho": "Cor Ouro",
-      "dataUltimaEntrada": "28/09/2026",
-      "subcategoria_id": "14",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6371",
-      "descricao": "RELOGIO BRACELETE INSP CARTIER LISO",
-      "imagem": "6371.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "129,90",
-      "precoConsignado": "159,90",
-      "banho": "Cor Ouro",
       "dataUltimaEntrada": "28/09/2026",
       "subcategoria_id": "14",
       "tags": "#NV#DT"
