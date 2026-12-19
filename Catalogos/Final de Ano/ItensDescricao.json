@@ -2,6 +2,30 @@
   "categoria": "Final de Ano",
   "produtos": [
     {
+      "codigo": "6787",
+      "descricao": "PIERCING FAKE CRAVEJADO CRISTAL LUXO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6787.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "19/12/2026",
+      "tags": "#NV#DT#EX#FA"
+    },
+    {
+      "codigo": "6783",
+      "descricao": "CONJUNTO FOLHA ORGÂNICA 42+5CM",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6783.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "149,90",
+      "precoConsignado": "169,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "19/12/2026",
+      "tags": "#NV#DT#FA"
+    },
+    {
       "codigo": "6776",
       "descricao": "CONJUNTO GOTA CRISTAL 46CM",
       "tipo": "Semijoia banhada a Prata",
