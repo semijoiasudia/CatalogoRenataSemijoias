@@ -170,18 +170,6 @@
       "tags": "#NV"
     },
     {
-      "codigo": "6094",
-      "descricao": "RELOGIO CASIO MINI QUADRADO 1ª LINHA - FUNDO PRETO",
-      "imagem": "6094.jpg",
-      "pastaFotos": "Catalogos/Relogios/",
-      "precoOferta": "129,90",
-      "precoConsignado": "149,90",
-      "banho": "Inox",
-      "dataUltimaEntrada": "22/07/2026",
-      "subcategoria_id": "18",
-      "tags": "#NV"
-    },
-    {
       "codigo": "6300",
       "descricao": "RELOGIO DIG. E ANALÓGICO LUZ - PULSEIRA BORRACHA MASCULINO",
       "imagem": "6300.jpg",
@@ -202,6 +190,17 @@
       "dataUltimaEntrada": "19/06/2026",
       "subcategoria_id": "14",
       "tags": "#DT"
+    },
+    {
+      "codigo": "6256",
+      "descricao": "RELOGIO RETANGULAR FUNDO BRANCO",
+      "imagem": "6256.jpg",
+      "pastaFotos": "Catalogos/Relogios/",
+      "precoOferta": "119,90",
+      "precoConsignado": "139,90",
+      "banho": "Cor Prata",
+      "dataUltimaEntrada": "11/06/2026",
+      "subcategoria_id": "18"
     },
     {
       "codigo": "5978",
