@@ -275,6 +275,18 @@
       "subcategoria_id": "1"
     },
     {
+      "codigo": "6727",
+      "descricao": "RELOGIO INSPIRAÇÃO RETANGULAR - ALGARISMOS",
+      "imagem": "6727.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "169,90",
+      "precoConsignado": "179,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "27/11/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "18"
+    },
+    {
       "codigo": "6721",
       "descricao": "RELOGIO TAG HEUER CARRERA AZUL - PULSEIRA BORRACHA",
       "imagem": "6721.jpg",
@@ -310,18 +322,6 @@
       "dataUltimaEntrada": "26/11/2026",
       "tags": "#NV#DT#BK",
       "subcategoria_id": "3"
-    },
-    {
-      "codigo": "6718",
-      "descricao": "ANEL REGULÁVEL SOLITÁRIO ZIRCÔNIA 10MM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6718.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "109,90",
-      "precoConsignado": "129,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "25/11/2026",
-      "tags": "#NV#DT#EX#FA"
     },
     {
       "codigo": "6709",
@@ -961,18 +961,6 @@
       "tags": "#NV#DT"
     },
     {
-      "codigo": "6535",
-      "descricao": "PULSEIRA DUPLA COM PINGENTE DE CORAÇÃO CRAVEJADO COLORS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6535.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "109,90",
-      "precoConsignado": "119,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "01/09/2026",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6533",
       "descricao": "PULSEIRA PINGENTE FÉ CRAVEJADA CRISTAL",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1205,31 +1193,6 @@
       "subcategoria_id": "10"
     },
     {
-      "codigo": "6453",
-      "descricao": "BRINCO ARGOLA CRAVEJADA 3 FILEIRAS COLORS 14MM",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6453.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "12/08/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "3"
-    },
-    {
-      "codigo": "6445",
-      "descricao": "COLAR ELOS CARTIER 2X7 46+4CM",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6445.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "09/08/2026",
-      "tags": "#NV#DT"
-    },
-    {
       "codigo": "6438",
       "descricao": "CONJUNTO ZIRCÔNICA GOTA VERMELHO E VERDE 46+5CM",
       "tipo": "Semijoia banhada a Prata",
@@ -1304,32 +1267,6 @@
       "subcategoria_id": "10"
     },
     {
-      "codigo": "6406",
-      "descricao": "BRINCO TRIO ARGOLA CLICK 3 CORAÇÕES CRAVEJADOS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6406.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "129,90",
-      "precoConsignado": "159,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/07/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "22"
-    },
-    {
-      "codigo": "6400",
-      "descricao": "BRINCO ARGOLA CLICK 2 FILEIRAS CRAVEJADAS COLORS",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6400.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "29/07/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "3"
-    },
-    {
       "codigo": "6392",
       "descricao": "BRACELETE INOX BRACELETE PAI NOSSO",
       "tipo": "Aço Inox",
@@ -1374,18 +1311,6 @@
       "precoOferta": "109,90",
       "precoConsignado": "119,90",
       "banho": "Ouro 18k",
-      "dataUltimaEntrada": "28/06/2026",
-      "tags": "#DT"
-    },
-    {
-      "codigo": "6329",
-      "descricao": "PULSEIRA CÍRCULOS",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6329.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
-      "banho": "Prata",
       "dataUltimaEntrada": "28/06/2026",
       "tags": "#DT"
     },
