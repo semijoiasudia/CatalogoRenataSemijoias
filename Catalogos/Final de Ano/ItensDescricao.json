@@ -184,18 +184,6 @@
       "tags": "#NV#DT#FA#EX"
     },
     {
-      "codigo": "6748",
-      "descricao": "ANEL REGULÁVEL SOLITÁRIO PONTO DE LUZ CRISTAL",
-      "tipo": "Semijoia banhada a Prata",
-      "imagem": "6748.jpg",
-      "pastaFotos": "Catalogos/Final de Ano/",
-      "precoOferta": "64,90",
-      "precoConsignado": "74,90",
-      "banho": "Prata",
-      "dataUltimaEntrada": "08/12/2026",
-      "tags": "#NV#FA"
-    },
-    {
       "codigo": "6746",
       "descricao": "ANEL REGULÁVEL 2 ESFERAS",
       "tipo": "Semijoia banhada a Prata",
@@ -312,6 +300,18 @@
       "subcategoria_id": "1"
     },
     {
+      "codigo": "6716",
+      "descricao": "BRACELETE INOX GOTAS ZIRCÔNIAS E LISAS",
+      "tipo": "Aço Inox",
+      "imagem": "6716.jpg",
+      "pastaFotos": "Catalogos/Final de Ano/",
+      "precoOferta": "59,90",
+      "precoConsignado": "69,90",
+      "banho": "Inox Dourado",
+      "dataUltimaEntrada": "11/12/2026",
+      "tags": "#NV#FA"
+    },
+    {
       "codigo": "6709",
       "descricao": "BRINCO TRIO ARGOLA CLICK RETANGULAR CRAVEJADA CRISTAL",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -360,7 +360,7 @@
       "precoConsignado": "119,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "18/11/2026",
-      "tags": "#NV#DT#EX#FA",
+      "tags": "#NV#DT#FA",
       "subcategoria_id": "10"
     },
     {

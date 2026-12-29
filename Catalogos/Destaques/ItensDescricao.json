@@ -372,7 +372,7 @@
       "precoConsignado": "119,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "18/11/2026",
-      "tags": "#NV#DT#EX#FA",
+      "tags": "#NV#DT#FA",
       "subcategoria_id": "10"
     },
     {
@@ -426,31 +426,6 @@
       "dataUltimaEntrada": "02/11/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "10"
-    },
-    {
-      "codigo": "6688",
-      "descricao": "BRINCO TRIO ARGOLA CLICK OVAL CRAVEJADA CRISTAL",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6688.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "129,90",
-      "precoConsignado": "149,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "02/11/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "22"
-    },
-    {
-      "codigo": "6684",
-      "descricao": "COLAR CORAÇÃO MADREPÉROLA 46+5CM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6684.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "89,90",
-      "precoConsignado": "109,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "02/11/2026",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "6680",
@@ -775,19 +750,6 @@
       "subcategoria_id": "25"
     },
     {
-      "codigo": "6619",
-      "descricao": "BRINCO TRIO PÉROLA / CORAÇÃO / PONTO DE LUZ",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6619.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "09/10/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "25"
-    },
-    {
       "codigo": "6617",
       "descricao": "BRINCO ARGOLA COM PINGENTE PÉROLA GOTA E CORAÇÃO CRISTAL",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -924,6 +886,18 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6535",
+      "descricao": "PULSEIRA DUPLA COM PINGENTE DE CORAÇÃO CRAVEJADO COLORS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6535.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "01/09/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6533",
       "descricao": "PULSEIRA PINGENTE FÉ CRAVEJADA CRISTAL",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -972,6 +946,31 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6518",
+      "descricao": "BRINCO CORAÇÃO COM 3 FIOS E PINGENTES DE CORAÇÃO",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6518.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "104,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "31/08/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "10"
+    },
+    {
+      "codigo": "6514",
+      "descricao": "PULSEIRA TIFFANYS 4MM COLORIDAS",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6514.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "26/08/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6509",
       "descricao": "PULSEIRA 3 CORAÇÕES COLORIDOS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -993,18 +992,6 @@
       "precoConsignado": "79,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "26/08/2026",
-      "tags": "#NV#DT"
-    },
-    {
-      "codigo": "6502",
-      "descricao": "CONJUNTO PEDRA OVAL AZUL TURQUESA 8X10MM 46+5CM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6502.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "129,90",
-      "precoConsignado": "149,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "24/08/2026",
       "tags": "#NV#DT"
     },
     {
@@ -1092,6 +1079,18 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6479",
+      "descricao": "CONJUNTO ZIRCÔNIA QUADRADA ROSA 44+4CM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6479.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "109,90",
+      "precoConsignado": "119,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "13/08/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6472",
       "descricao": "BRINCO ARGOLA FORMATO GOTA LISA TAM M 3,5CM",
       "tipo": "Semijoia banhada a Prata",
@@ -1103,6 +1102,19 @@
       "dataUltimaEntrada": "13/08/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "5"
+    },
+    {
+      "codigo": "6471",
+      "descricao": "BRINCO TRIO ESFERAS LISAS 5/7/10MM",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6471.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "13/08/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "25"
     },
     {
       "codigo": "6461",
@@ -1143,6 +1155,18 @@
       "tags": "#NV#DT"
     },
     {
+      "codigo": "6426",
+      "descricao": "ANEL REGULÁVEL CORAÇÃO CRAVEJADO PRETO",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6426.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "69,90",
+      "precoConsignado": "79,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/08/2026",
+      "tags": "#NV#DT"
+    },
+    {
       "codigo": "6424",
       "descricao": "ANEL REGULÁVEL FIO CRAVEJADO VERDE E GOTA VAZADA",
       "tipo": "Semijoia banhada a Prata",
@@ -1166,19 +1190,6 @@
       "dataUltimaEntrada": "30/07/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "9"
-    },
-    {
-      "codigo": "6408",
-      "descricao": "BRINCO BORBOLETA COM FIO CASCATA",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6408.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "69,90",
-      "precoConsignado": "79,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "30/07/2026",
-      "tags": "#NV#DT",
-      "subcategoria_id": "10"
     },
     {
       "codigo": "6392",
@@ -1217,6 +1228,18 @@
       "tags": "#DT"
     },
     {
+      "codigo": "6329",
+      "descricao": "PULSEIRA CÍRCULOS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6329.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "69,90",
+      "precoConsignado": "79,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "28/06/2026",
+      "tags": "#DT"
+    },
+    {
       "codigo": "6328",
       "descricao": "PULSEIRA CÍRCULOS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1226,6 +1249,18 @@
       "precoConsignado": "89,90",
       "banho": "Ouro 18k",
       "dataUltimaEntrada": "28/06/2026",
+      "tags": "#NV#DT"
+    },
+    {
+      "codigo": "6319",
+      "descricao": "ANEL REGULÁVEL TREVO CRAVEJADO CRISTAL",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6319.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "69,90",
+      "precoConsignado": "79,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "08/08/2026",
       "tags": "#NV#DT"
     },
     {
@@ -1339,18 +1374,6 @@
       "dataUltimaEntrada": "29/05/2026",
       "tags": "#NV#DT",
       "subcategoria_id": "9"
-    },
-    {
-      "codigo": "6160",
-      "descricao": "CONJUNTO ORGÂNICO VAZADO 39+4CM",
-      "tipo": "Semijoia banhada a Ouro 18k",
-      "imagem": "6160.jpg",
-      "pastaFotos": "Catalogos/Destaques/",
-      "precoOferta": "149,90",
-      "precoConsignado": "179,90",
-      "banho": "Ouro 18k",
-      "dataUltimaEntrada": "21/05/2026",
-      "tags": "#NV#DT"
     },
     {
       "codigo": "6089",
@@ -1529,6 +1552,19 @@
       "tags": "#DT#NV"
     },
     {
+      "codigo": "4619",
+      "descricao": "BRINCO EAR CUFF 2 FLORES",
+      "tipo": "Semijoia banhada a Ródio Branco",
+      "imagem": "4619.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "42,90",
+      "precoConsignado": "69,90",
+      "banho": "Ródio Branco",
+      "dataUltimaEntrada": "25/07/2025",
+      "tags": "#NV#DT",
+      "subcategoria_id": "12"
+    },
+    {
       "codigo": "4563",
       "descricao": "BRINCO ARGOLA CLICK FORMATO CORAÇÃO CRAVEJADA COLORS",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -1540,6 +1576,19 @@
       "dataUltimaEntrada": "09/07/2025",
       "tags": "#NV#DT",
       "subcategoria_id": "3"
+    },
+    {
+      "codigo": "4547",
+      "descricao": "BRINCO LOSANGO ZIRCÔNIAS CRISTAL",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "4547.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "34,90",
+      "precoConsignado": "62,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "05/07/2025",
+      "tags": "#NV#DT",
+      "subcategoria_id": "9"
     },
     {
       "codigo": "4226",
