@@ -2,6 +2,58 @@
   "categoria": "Destaques",
   "produtos": [
     {
+      "codigo": "6798",
+      "descricao": "BRINCO PEDRAS COLORIDAS E MOEDAS",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6798.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "30/12/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "19"
+    },
+    {
+      "codigo": "6796",
+      "descricao": "BRINCO TRIO ARGOLA CORAÇÃO CRISTAL E 2 PONTOS DE LUZ",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6796.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "102,00",
+      "banho": "Prata",
+      "dataUltimaEntrada": "30/12/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "20"
+    },
+    {
+      "codigo": "6795",
+      "descricao": "BRINCO TRIO PONTO DE LUZ ROXO VERDE E CRISLTAL",
+      "tipo": "Semijoia banhada a Prata",
+      "imagem": "6795.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "69,90",
+      "precoConsignado": "89,90",
+      "banho": "Prata",
+      "dataUltimaEntrada": "30/12/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "26"
+    },
+    {
+      "codigo": "6790",
+      "descricao": "BRINCO TRIO ARGOLA COM GOTA CRISTAL E 2 PONTOS DE LUZ",
+      "tipo": "Semijoia banhada a Ouro 18k",
+      "imagem": "6790.jpg",
+      "pastaFotos": "Catalogos/Destaques/",
+      "precoOferta": "89,90",
+      "precoConsignado": "109,90",
+      "banho": "Ouro 18k",
+      "dataUltimaEntrada": "28/12/2026",
+      "tags": "#NV#DT",
+      "subcategoria_id": "20"
+    },
+    {
       "codigo": "6787",
       "descricao": "PIERCING FAKE CRAVEJADO CRISTAL LUXO",
       "tipo": "Semijoia banhada a Ouro 18k",
@@ -647,7 +699,7 @@
     },
     {
       "codigo": "6638",
-      "descricao": "BRINCO ARGOLINHA E PIERCING FAKE",
+      "descricao": "BRINCO EAR LINE ARGOLINHA E PIERCING FAKE",
       "tipo": "Semijoia banhada a Ouro 18k",
       "imagem": "6638.jpg",
       "pastaFotos": "Catalogos/Destaques/",
